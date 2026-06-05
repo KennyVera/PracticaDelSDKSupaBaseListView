@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PracticaDelSDKSupaBaseListView</string>
+    <string name="logo_uteq">Logo UTEQ</string>
+    <string name="semestre">Semestre</string>
+    <string name="materias">Materias</string>
+    <string-array name="niveles">
+        <item>Primero</item>
+        <item>Segundo</item>
+        <item>Tercero</item>
+        <item>Cuarto</item>
+        <item>Quinto</item>
+        <item>Sexto</item>
+        <item>Séptimo</item>
+    </string-array>
+</resources>
